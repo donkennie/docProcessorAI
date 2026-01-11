@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("docpAI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fbe0b26af8b512ac97f60d36603938e7e12ba84b")]
 [assembly: System.Reflection.AssemblyProductAttribute("docpAI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("docpAI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
